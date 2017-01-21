@@ -1,8 +1,11 @@
 1. 필터와 인터셉터 비교 링크들
-- "비교 전에 알아둘 내용 DispatcherServlet ":http://egloos.zum.com/springmvc/v/504151
-- "비교 전에 알아둘 내용(DispatcherServlet)":http://egloos.zum.com/springmvc/v/504151
+- "비교 전에 알아둘 내용 DispatcherServlet":http://egloos.zum.com/springmvc/v/504151
 - "필터와 인터셉터 비교 링크 1":http://changpd.blogspot.kr/2013/03/spring.html
 - "필터와 인터셉터 비교 링크 2":http://cocomo.tistory.com/199
 
 2. AOP
 - "AOP 개념 설명":http://najuung.tistory.com/65
+
+3. MVC
+- "MVC 디자인 패턴":http://winflahed.tistory.com/139
+- "전자정부 프레임워크에서의 MVC 패턴":http://jojonari.tistory.com/entry/egovframe-정복하기-Step06-MVC패턴의-이해
