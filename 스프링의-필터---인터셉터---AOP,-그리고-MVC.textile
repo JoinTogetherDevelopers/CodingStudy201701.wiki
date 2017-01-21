@@ -1,5 +1,6 @@
 1. 필터와 인터셉터 비교 링크들
 - "비교 전에 알아둘 내용 DispatcherServlet ":http://egloos.zum.com/springmvc/v/504151
+- "비교 전에 알아둘 내용(DispatcherServlet)":http://egloos.zum.com/springmvc/v/504151
 - "필터와 인터셉터 비교 링크 1":http://changpd.blogspot.kr/2013/03/spring.html
 - "필터와 인터셉터 비교 링크 2":http://cocomo.tistory.com/199
 
